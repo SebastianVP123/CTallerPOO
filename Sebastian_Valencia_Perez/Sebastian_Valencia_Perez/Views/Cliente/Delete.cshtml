@@ -1,0 +1,26 @@
+﻿@model Sebastian_Valencia_Perez.Models.Cliente
+
+<h2>Eliminar Cliente</h2>
+<div>
+    <form method="post" asp-action="Delete">
+        <div>
+            <label asp-for="Documento" class="control.label"></label>
+            <input asp-for="Documento" class="form-content" readonly />
+        </div>
+        <div>
+            <label asp-for="Nombre" class="control.label"></label>
+            <input asp-for="Nombre" class="form-content" readonly />
+        </div>
+        <div>
+            <label asp-for="Correo" class="control.label"></label>
+            <input asp-for="Correo" class="form-content" readonly />
+        </div>
+        <div>
+            <label asp-for="Telefono" class="control.label"></label>
+            <input asp-for="Telefono" class="form-content" readonly />
+        </div>
+        <div>
+            <input type="submit" value="Eliminar cliente" class="btn-primary" />
+        </div>
+    </form>
+</div>

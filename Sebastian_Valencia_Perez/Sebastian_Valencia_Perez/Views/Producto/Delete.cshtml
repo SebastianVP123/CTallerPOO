@@ -1,0 +1,25 @@
+﻿@model Sebastian_Valencia_Perez.Models.Producto
+
+<h2>Eliminar Producto</h2>
+<div>
+    <form method="post" asp-action="Delete">
+        <div>
+            <label asp-for="Nombre" class="control.label"></label>
+            <input asp-for="Nombre" class="form-content" readonly />
+            <span asp-validation-for="Nombre" class="text-danger"></span>
+        </div>
+        <div>
+            <label asp-for="Precio" class="control.label"></label>
+            <input asp-for="Precio" class="form-content" readonly />
+            <span asp-validation-for="Precio" class="text-danger"></span>
+        </div>
+        <div>
+            <label asp-for="Stock" class="control.label"></label>
+            <input asp-for="Stock" class="form-content" readonly />
+            <span asp-validation-for="Stock" class="text-danger"></span>
+        </div>
+        <div>
+            <input type="submit" value="Eliminar producto" class="btn-primary" />
+        </div>
+    </form>
+</div>
